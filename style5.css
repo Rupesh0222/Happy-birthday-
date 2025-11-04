@@ -1,0 +1,76 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #ffe4e9, #ffd9f2, #fff9fb);
+    text-align: center;
+    overflow: hidden;
+    animation: fadePage 1.2s ease;
+}
+
+@keyframes fadePage {
+    from {opacity:0; transform: translateY(8px);}
+    to {opacity:1; transform: translateY(0);}
+}
+
+.container {
+    margin-top: 15vh;
+    padding: 0 20px;
+}
+
+.typewriter {
+    font-size: 22px;
+    color: #c20020;
+    font-weight: 600;
+    min-height: 60px;
+}
+
+.message-card {
+    width: 80%;
+    margin: 25px auto;
+    background: rgba(255,255,255,0.35);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    padding: 18px;
+    border: 2px solid rgba(255,215,0,0.35);
+    box-shadow: 0 6px 20px rgba(200,0,40,0.15);
+}
+
+.cute-btn {
+    margin-top: 20px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    background: linear-gradient(90deg, #c7a538, #f7d876, #c7a538);
+    animation: pulse 2s infinite ease-in-out;
+}
+
+@keyframes pulse {
+    0%,100% {transform: scale(1);}
+    50% {transform: scale(1.07);}
+}
+
+.heart {
+    position: fixed;
+    font-size: 26px;
+    opacity: 0.85;
+    animation: floatUp 5s linear forwards;
+}
+
+@keyframes floatUp {
+    0% {transform: translateY(0) scale(0.6); opacity: 0;}
+    25% {opacity: 1;}
+    100% {transform: translateY(-100vh) scale(1.2); opacity: 0;}
+}
+
+.sparkle {
+    position: fixed;
+    font-size: 18px;
+    animation: sparkleUp 1.5s ease forwards;
+}
+
+@keyframes sparkleUp {
+    0% {transform: translateY(0) scale(0.7); opacity:1;}
+    100% {transform: translateY(-70px) scale(1.4); opacity:0;}
+}

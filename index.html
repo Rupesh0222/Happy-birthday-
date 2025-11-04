@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Birthday Surprise — Entry</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="center">
+    <section class="card" role="dialog" aria-labelledby="title">
+      <h1 id="title">Password Dalo Didiiii 🌸</h1>
+      <p class="hint">Lelo ab gift password daal ke 🤡</p>
+
+      <label class="input-wrap" for="pwd">
+        <input id="pwd" type="password" placeholder="Secret password" aria-label="Password">
+      </label>
+
+      <button id="enterBtn" class="btn">ENTER 🎀</button>
+      <div id="err" class="error" role="status" aria-live="polite">Firse try karo didii</div>
+      <p class="small">Hint: Hum roj kya khelne ka plan cancel karte hai didii??🤨🧐 </p>
+    </section>
+  </main>
+
+  <!-- confetti canvas -->
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- balloons container (JS inject karega) -->
+  <div id="balloonContainer" aria-hidden="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
